@@ -1,0 +1,1 @@
+# aquarex-trading-academy
